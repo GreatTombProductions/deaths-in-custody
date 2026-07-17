@@ -1,0 +1,222 @@
+[
+  {
+    "record_id": "prison-2975",
+    "full_name": "Robert Angell",
+    "sort_name": "Angell, Robert",
+    "death_date": "2019-11-14",
+    "facility": "GLORIA MCDONALD AWAITING TRIAL & MEDIUM SEC FAC",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-2974",
+    "full_name": "Robert Gonder",
+    "sort_name": "Gonder, Robert",
+    "death_date": "2019-08-07",
+    "facility": "JOHN MORAN MEDIUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-2973",
+    "full_name": "Dominic Degre",
+    "sort_name": "Degre, Dominic",
+    "death_date": "2019-07-30",
+    "facility": "ANTHONY P TRAVISONO INTAKE SERVICE CENTER",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-6996",
+    "full_name": "Gerald Bates",
+    "sort_name": "Bates, Gerald",
+    "death_date": "2018-09-08",
+    "facility": "ANTHONY P TRAVISONO INTAKE SERVICE CENTER",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-6999",
+    "full_name": "Carlton Bleau",
+    "sort_name": "Bleau, Carlton",
+    "death_date": "2018-07-09",
+    "facility": "GLORIA MCDONALD AWAITING TRIAL & MEDIUM SEC FAC",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-6995",
+    "full_name": "Daniel Serrano",
+    "sort_name": "Serrano, Daniel",
+    "death_date": "2018-06-03",
+    "facility": "ANTHONY P TRAVISONO INTAKE SERVICE CENTER",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-6998",
+    "full_name": "David Lyons",
+    "sort_name": "Lyons, David",
+    "death_date": "2018-04-22",
+    "facility": "GLORIA MCDONALD AWAITING TRIAL & MEDIUM SEC FAC",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-6997",
+    "full_name": "William Pelletier",
+    "sort_name": "Pelletier, William",
+    "death_date": "2018-04-01",
+    "facility": "ANTHONY P TRAVISONO INTAKE SERVICE CENTER",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11019",
+    "full_name": "Frank L Marrapese",
+    "sort_name": "Marrapese, Frank L.",
+    "death_date": "2017-12-22",
+    "facility": "MAXIMUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11017",
+    "full_name": "Christian J Boucher",
+    "sort_name": "Boucher, Christian J.",
+    "death_date": "2017-12-10",
+    "facility": "JOHN MORAN MEDIUM SECURITY FACILITY",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "Hispanic or Latino",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11018",
+    "full_name": "Pedro Moyet",
+    "sort_name": "Moyet, Pedro",
+    "death_date": "2017-12-06",
+    "facility": "JOHN MORAN MEDIUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11016",
+    "full_name": "Ralph Racca",
+    "sort_name": "Racca, Ralph",
+    "death_date": "2017-09-07",
+    "facility": "JOHN MORAN MEDIUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11012",
+    "full_name": "Dyllan McKenzie",
+    "sort_name": "McKenzie, Dyllan",
+    "death_date": "2017-07-13",
+    "facility": "INTAKE SERVICE CENTER NORTH",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11015",
+    "full_name": "Ronald Leddy",
+    "sort_name": "Leddy, Ronald",
+    "death_date": "2017-06-09",
+    "facility": "MAXIMUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11013",
+    "full_name": "James Tebow",
+    "sort_name": "Tebow, James",
+    "death_date": "2017-03-17",
+    "facility": "MAXIMUM SECURITY FACILITY",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-11014",
+    "full_name": "Luis M Pena",
+    "sort_name": "Pena, Luis M.",
+    "death_date": "2017-01-28",
+    "facility": "JOHN MORAN MEDIUM SECURITY FACILITY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "Hispanic or Latino",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14834",
+    "full_name": "Christopher James",
+    "sort_name": "James, Christopher",
+    "death_date": "2016-08-05",
+    "facility": "State of Rhode Island Department of Corrections",
+    "cause": "AIDS-related",
+    "source": "prison",
+    "race": "Black or African American",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14833",
+    "full_name": "Luz Morales",
+    "sort_name": "Morales, Luz",
+    "death_date": "2016-04-02",
+    "facility": "RI Department of Corrections",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "Hispanic or Latino",
+    "gender": "Female"
+  },
+  {
+    "record_id": "prison-16383",
+    "full_name": "Troy L Hall",
+    "sort_name": "Hall, Troy L.",
+    "death_date": "2015-11-01",
+    "facility": "State of Rhode Island Department of Corrections",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "Black or African American",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-16382",
+    "full_name": "Tara L Mingo",
+    "sort_name": "Mingo, Tara L.",
+    "death_date": "2015-10-24",
+    "facility": "State of Rhode Island Department of Corrections",
+    "cause": "Other",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  }
+]

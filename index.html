@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deaths in Custody Check — Search BJS Mortality Data</title>
+    <meta name="description" content="Search 21,341 individual-level deaths in U.S. prisons and local jails (2015–2019). Unredacted BJS data: name, facility, cause of death, offense, and detail.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Deaths in Custody Check</h1>
+        <p class="subtitle">Look up deaths in U.S. prisons and local jails</p>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <div class="search-tabs">
+                <button class="tab active" data-tab="name">Person Name</button>
+                <button class="tab" data-tab="facility">Facility Name</button>
+                <button class="tab" data-tab="state">Browse by State</button>
+            </div>
+            <div id="name-search" class="search-panel active">
+                <input type="text" id="name-input" placeholder="Search by last name or first name…" autocomplete="off" autofocus>
+            </div>
+            <div id="facility-search" class="search-panel">
+                <input type="text" id="facility-input" placeholder="Search by facility name…" autocomplete="off">
+            </div>
+            <div id="state-search" class="search-panel">
+                <select id="state-select">
+                    <option value="">Select a state…</option>
+                </select>
+            </div>
+            <div id="search-status" class="search-status"></div>
+        </div>
+
+        <div id="results" class="results"></div>
+
+        <div id="detail" class="detail hidden">
+            <button id="back-btn" class="back-btn">&larr; Back to results</button>
+            <div id="detail-content"></div>
+        </div>
+
+        <div id="intro" class="intro">
+            <div class="intro-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-total">—</div>
+                    <div class="stat-label">Deaths in Custody</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-facilities">—</div>
+                    <div class="stat-label">Correctional Facilities</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-states">—</div>
+                    <div class="stat-label">States Covered</div>
+                </div>
+            </div>
+            <div class="intro-text">
+                <h2>What is this?</h2>
+                <p>Individual-level data on deaths in U.S. <strong>state prisons</strong> and <strong>local jails</strong>,
+                   released unredacted by the Bureau of Justice Statistics (BJS) under the Death in Custody Reporting Act.
+                   Covers October 2015 through December 2019.</p>
+
+                <h2>What can I find?</h2>
+                <ul>
+                    <li><strong>Who died</strong> — name, age, race, gender</li>
+                    <li><strong>Where</strong> — facility name and location, state</li>
+                    <li><strong>Why</strong> — cause of death (illness, suicide, homicide, drug intoxication)</li>
+                    <li><strong>Circumstances</strong> — where in the facility the death occurred, time of day</li>
+                    <li><strong>Offense</strong> — the charge the person was held on</li>
+                    <li><strong>Detail</strong> — narrative descriptions of suicide, homicide, illness, or other circumstances</li>
+                </ul>
+
+                <h2>Where does the data come from?</h2>
+                <p><a href="https://www.ojp.gov/program/ojp-freedom-information-act/ojp-reading-room" target="_blank" rel="noopener">BJS Mortality in Correctional Institutions (MCI)</a>, obtained via FOIA.
+                   Publicly released as Excel spreadsheets. This tool makes the data searchable.</p>
+
+                <p class="source-note"><strong>Note:</strong> This data includes names of deceased individuals,
+                   as released by BJS. It does not include deaths in federal prisons, ICE detention, or
+                   police encounters (see companion tools for those).</p>
+
+                <p class="data-note">Source: <a href="https://www.ojp.gov/program/ojp-freedom-information-act/ojp-reading-room" target="_blank" rel="noopener">BJS MCI Data via OJP FOIA Reading Room</a>.
+                   Data: October 2015 – December 2019. This tool is not affiliated with the Department of Justice.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Data: <a href="https://www.ojp.gov/program/ojp-freedom-information-act/ojp-reading-room" target="_blank" rel="noopener">BJS MCI via OJP FOIA Reading Room</a>. Not affiliated with DOJ.</p>
+    </footer>
+
+    <script src="app.js"></script>
+<p class="quest-board-feedback" style="margin:1.25rem auto;max-width:720px;padding:0 1rem;text-align:center;font-size:0.85rem;color:#888;">Have feedback or a related data lead? <a href="https://greattombproductions.github.io/quest-board/?project=deaths-in-custody#suggest" target="_blank" rel="noopener">Suggest it on the Quest Board</a>.</p>
+</body>
+</html>

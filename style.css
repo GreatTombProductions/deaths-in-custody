@@ -1,0 +1,412 @@
+/* Deaths in Custody Check — Styles */
+
+:root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface-hover: #1a1a28;
+    --border: #282840;
+    --text: #d4d4e0;
+    --text-dim: #8080a0;
+    --accent: #8b5cf6;
+    --accent-dim: #6d4dd6;
+    --prison: #ef4444;
+    --prison-dim: #7f1d1d;
+    --jail: #f59e0b;
+    --jail-dim: #78350f;
+    --card: #141421;
+    --card-hover: #1a1a2e;
+    --red: #ef4444;
+    --red-dim: #7f1d1d;
+    --amber: #f59e0b;
+    --amber-dim: #78350f;
+    --purple: #a78bfa;
+    --green: #34d399;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, var(--prison-dim) 0%, var(--jail-dim) 50%, var(--surface) 100%);
+    padding: 2rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--text-dim);
+    font-size: 1.1rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+/* ── Search ── */
+.search-container {
+    margin-bottom: 1.5rem;
+}
+
+.search-tabs {
+    display: flex;
+    gap: 0.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.tab {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 6px 6px 0 0;
+    border-bottom: none;
+    transition: all 0.15s;
+}
+
+.tab:hover { color: var(--text); background: var(--surface-hover); }
+.tab.active {
+    color: var(--text);
+    background: var(--card);
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+.search-panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0 8px 8px 8px;
+    padding: 1rem;
+}
+.search-panel.active { display: block; }
+
+#name-input, #facility-input, #state-select {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    font-size: 1.1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    outline: none;
+}
+#name-input:focus, #facility-input:focus, #state-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+#state-select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%238080a0' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+}
+
+.search-status {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    margin-top: 0.5rem;
+    min-height: 1.2rem;
+}
+
+/* ── Results ── */
+.results { margin-bottom: 2rem; }
+
+.result-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.result-card:hover {
+    background: var(--card-hover);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+.result-name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #e8e8f0;
+    margin-bottom: 0.25rem;
+}
+
+.result-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+}
+.result-meta span {
+    padding: 0.15rem 0.5rem;
+    background: var(--surface);
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.source-tag {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+.source-tag.prison { color: var(--prison); }
+.source-tag.jail { color: var(--jail); }
+.source-tag.big {
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+.source-tag.big.prison { background: var(--prison-dim); color: #fca5a5; }
+.source-tag.big.jail { background: var(--jail-dim); color: #fcd34d; }
+
+.no-results {
+    text-align: center;
+    color: var(--text-dim);
+    padding: 3rem 1rem;
+    font-size: 1.1rem;
+}
+
+/* ── Detail ── */
+.detail.hidden, .results.hidden, .intro.hidden { display: none; }
+
+.detail { max-width: 800px; margin: 0 auto; }
+
+.back-btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.15s;
+}
+.back-btn:hover { background: var(--surface-hover); }
+
+.detail h2 {
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+.detail-tags span {
+    padding: 0.2rem 0.65rem;
+    background: var(--surface);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+}
+
+.detail-section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.detail-section h3 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1rem;
+}
+@media (max-width: 500px) {
+    .detail-grid { grid-template-columns: 1fr; }
+}
+
+.kv { display: flex; flex-direction: column; gap: 0.1rem; }
+.kv-label { font-size: 0.75rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.04em; }
+.kv-value { font-size: 0.95rem; color: var(--text); }
+
+.detail-section ul {
+    list-style: none;
+    padding: 0;
+}
+.detail-section ul li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+.detail-section ul li:last-child { border-bottom: none; }
+.detail-section ul li.na { color: var(--text-dim); font-style: italic; }
+.legal-status { color: var(--text-dim) !important; font-size: 0.85rem; }
+
+.narrative {
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 6px;
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    border-left: 3px solid var(--accent);
+}
+
+/* ── Facility detail header ── */
+.facility-detail-header {
+    margin-bottom: 1.25rem;
+}
+.facility-detail-header p {
+    color: var(--text-dim);
+    margin-bottom: 0.75rem;
+}
+.cause-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+}
+.cause-chip {
+    padding: 0.2rem 0.6rem;
+    background: var(--surface);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+}
+
+/* ── State view ── */
+.state-header {
+    margin-bottom: 1.5rem;
+}
+.state-header h2 {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+.state-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+.stat-card.small {
+    padding: 0.75rem;
+}
+.stat-card.small .stat-number {
+    font-size: 1.3rem;
+}
+.state-years {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    margin-top: 0.25rem;
+}
+#state-search h3 {  /* selector for state browse h3 */
+    /* This heading is generated by JS */
+}
+
+/* ── Intro ── */
+.intro-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    text-align: center;
+}
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #e0d0ff;
+}
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    margin-top: 0.25rem;
+}
+
+.intro-text {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    line-height: 1.7;
+}
+
+.intro-text h2 {
+    font-size: 1.15rem;
+    color: #fff;
+    margin: 1.25rem 0 0.5rem;
+}
+.intro-text h2:first-child { margin-top: 0; }
+
+.intro-text ul {
+    margin: 0.5rem 0 0.75rem 1.5rem;
+}
+.intro-text ul li {
+    margin-bottom: 0.3rem;
+}
+.intro-text a {
+    color: var(--accent);
+    text-decoration: none;
+}
+.intro-text a:hover { text-decoration: underline; }
+.source-note {
+    background: var(--surface);
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    border-left: 3px solid var(--jail);
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+}
+.data-note {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+}
+
+/* ── Footer ── */
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    margin-top: 2rem;
+}
+footer a { color: var(--text-dim); }

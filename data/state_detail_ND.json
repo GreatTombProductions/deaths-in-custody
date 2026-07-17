@@ -1,0 +1,178 @@
+[
+  {
+    "record_id": "prison-2540",
+    "full_name": "Arthur R Willoughby",
+    "sort_name": "Willoughby, Arthur R.",
+    "death_date": "2019-03-16",
+    "facility": "NORTH DAKOTA STATE PENITENTIARY",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-2029",
+    "full_name": "Lonny L Bradley",
+    "sort_name": "Bradley, Lonny L.",
+    "death_date": "2018-10-05",
+    "facility": "Barnes County Correctional Facility",
+    "cause": "Suicide",
+    "source": "jail",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-2031",
+    "full_name": "David J Grove",
+    "sort_name": "Grove, David J.",
+    "death_date": "2018-09-02",
+    "facility": "Lake Region Correctional Facility",
+    "cause": "Suicide",
+    "source": "jail",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-2030",
+    "full_name": "Samuel Nelson",
+    "sort_name": "Nelson, Samuel",
+    "death_date": "2018-07-09",
+    "facility": "Grand Forks County Correctional Center",
+    "cause": "Accidental Alcohol / Drug Intoxication",
+    "source": "jail",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-2308",
+    "full_name": "Debra E Mountford",
+    "sort_name": "Mountford, Debra E.",
+    "death_date": "2018-06-13",
+    "facility": "McLean County Jail",
+    "cause": "Illness / Natural Causes",
+    "source": "jail",
+    "race": "White",
+    "gender": "Female"
+  },
+  {
+    "record_id": "jail-2032",
+    "full_name": "Oscar J Wilkie",
+    "sort_name": "Wilkie, Oscar J.",
+    "death_date": "2018-04-14",
+    "facility": "Rolette County Law Enforcement Center",
+    "cause": "Accidental Alcohol / Drug Intoxication",
+    "source": "jail",
+    "race": "American Indian / Alaska Native",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-2033",
+    "full_name": "Oscar J Wilkie",
+    "sort_name": "Wilkie, Oscar J.",
+    "death_date": "2018-01-08",
+    "facility": "Ward County Detention Center",
+    "cause": "Illness / Natural Causes",
+    "source": "jail",
+    "race": "American Indian / Alaska Native",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-10570",
+    "full_name": "Dustin R Lehman",
+    "sort_name": "Lehman, Dustin R.",
+    "death_date": "2017-12-13",
+    "facility": "JAMES RIVER CORRECTIONAL CENTER",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-10569",
+    "full_name": "David J Mehring",
+    "sort_name": "Mehring, David J.",
+    "death_date": "2017-10-11",
+    "facility": "MISSOURI RIVER CORRECTIONAL CENTER",
+    "cause": "AIDS-related",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-3142",
+    "full_name": "Nathan Dogskin",
+    "sort_name": "Dogskin, Nathan",
+    "death_date": "2017-04-22",
+    "facility": "Grand Forks County Correctional Center",
+    "cause": "Illness / Natural Causes",
+    "source": "jail",
+    "race": "American Indian / Alaska Native",
+    "gender": "Male"
+  },
+  {
+    "record_id": "jail-4209",
+    "full_name": "Walter S Springstead",
+    "sort_name": "Springstead, Walter S.",
+    "death_date": "2016-12-12",
+    "facility": "Ward County Jail",
+    "cause": "Suicide",
+    "source": "jail",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14387",
+    "full_name": "Charles E Syvertson",
+    "sort_name": "Syvertson, Charles E.",
+    "death_date": "2016-10-10",
+    "facility": "North Dakota State Penitentiary",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14386",
+    "full_name": "Shane M Racine",
+    "sort_name": "Racine, Shane M.",
+    "death_date": "2016-09-22",
+    "facility": "North Dakota State Penitentiary",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "American Indian / Alaska Native",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14388",
+    "full_name": "Jayta M Schmidt",
+    "sort_name": "Schmidt, Jayta M.",
+    "death_date": "2016-07-13",
+    "facility": "Dakota Womens Correctional and Rehabilitation Center",
+    "cause": "Suicide",
+    "source": "prison",
+    "race": "White",
+    "gender": "Female"
+  },
+  {
+    "record_id": "jail-4208",
+    "full_name": "Fred A Demery",
+    "sort_name": "Demery, Fred A.",
+    "death_date": "2016-05-24",
+    "facility": "Heart of America Corrections and Treatment Center",
+    "cause": "Illness / Natural Causes",
+    "source": "jail",
+    "race": "American Indian / Alaska Native",
+    "gender": "Male"
+  },
+  {
+    "record_id": "prison-14385",
+    "full_name": "john R Straight",
+    "sort_name": "Straight, john R.",
+    "death_date": "2016-05-15",
+    "facility": "North Dakota State Penitentiary",
+    "cause": "Illness / Natural Causes",
+    "source": "prison",
+    "race": "White",
+    "gender": "Male"
+  }
+]
